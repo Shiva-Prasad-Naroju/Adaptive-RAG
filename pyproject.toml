@@ -1,0 +1,21 @@
+[project]
+name = "adaptive-rag"
+version = "0.1.0"
+description = "This project implements the Adaptive RAG"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ddgs>=9.5.4",
+    "duckduckgo-search>=8.1.1",
+    "faiss-cpu>=1.12.0",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.27",
+    "langchain-core>=0.3.74",
+    "langchain-groq>=0.3.7",
+    "langchain-huggingface>=0.3.1",
+    "langgraph>=0.6.6",
+    "langgraph-cli[inmem]>=0.3.8",
+    "python-dotenv>=1.1.1",
+    "sentence-transformers>=5.1.0",
+    "wikipedia>=1.4.0",
+]
